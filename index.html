@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <link rel="shortcut icon" href="./images/front-logo.png" type="image/png">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <img class="logo-bug" src="./images/logo.png" alt="logo-bug">
+            <img class="logo-whi" src="./images/logo-white.png" alt="logo-whi">
+        </div>
+
+        <nav class="navbar">
+            <ul class="menu" id="menu">
+                <li class="ports">Portfolio</li>
+                <li class="ports">Seoul, Korea</li>
+                <li class="hd-menu"><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button class="hamburger" id="hamburger-btn">
+            <p>Menu</p>
+        </button>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="name">
+                <h1>KIM JIWON</h1>
+            </div>
+            <div class="onein">
+                <p>사람과 세상을<br>비주얼로 연결하는<br>미래의 아트디렉터</p>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-hd">
+                <p>01 <strong>About</strong></p>
+            </div>
+            <div class="about-stone">
+                <img src="./images/paint-solvent-logo.png" alt="about-stone">
+            </div>
+            <div class="about-con">
+                <div class="about-one">
+                    <div class="about-myin">
+                        <div class="about-me">
+                            <img src="./images/증명사진.JPG" alt="my photo">
+                        </div>
+                        <div class="about-onein">
+                            <h1>사람과 세상을 비주얼로 연결하는<br>미래의 아트디렉터 김지원입니다.</h1>
+                        </div>
+                    </div>
+                    <p>저는 다양한 능력을 통해 서로를 이해하고 공감하며 존중하여 좋은 결과물을 만드는 시작점을 이끌어낼 수 있는 사람입니다. <br> 이 화면 너머로 전해지는 울림을 고민하며,
+                        저만의 시각 언어를 차근차근 만들어 가고 있습니다.</p>
+                </div>
+                <div class="about-two">
+                    <h1>EDUCATION</h1>
+                    <p>성신여자대학교 디자인과 (2026 ~)</p>
+                    <h1>FIELDS OF INTEREST</h1>
+                    <p>Graphic Design</p>
+                    <p>UX/UI</p>
+                    <p>AI</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="skills-hd">
+                <p>02 <strong>Skills</strong></p>
+            </div>
+            <div class="tab-con">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="tools">Tools</button>
+                    <button class="tab-btn" data-tab="coding">Coding</button>
+                    <button class="tab-btn" data-tab="else">Else</button>
+                </div>
+
+                <div class="panel active" id="tools">
+                    <p>Photoshop / Illustrator / Figma / Blender / Midjourney</p>
+                    <img src="./images/tool.png" alt="tools">
+                </div>
+                <div class="panel" id="coding">
+                    <p>HTML / CSS / JavaScript</p>
+                    <img src="./images/coding.png" alt="coding">
+                </div>
+                <div class="panel" id="else">
+                    <p>사진촬영 / 커뮤니케이션 / 사용자 이해</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="projects-hd">
+                <p>03 <strong>Projects</strong></p>
+            </div>
+            <div class="pros-con">
+                <div class="pros">
+                    <button class="pro-btn active" data-tab="pro1">
+                        <span class="pro-n">밀도의 주파수</span>
+                        <span class="pro-e">사물의 밀도들이 내는 신호</span>
+                        <span class="pro-y">2026</span>
+                    </button>
+                    <button class="pro-btn" data-tab="pro2">
+                        <span class="pro-n">The Remnants</span>
+                        <span class="pro-e">인간이 사라진 뒤에도 남아 있는 기억과 인식의 잔해가, 스스로 반응하며 떠다니는 세계</span>
+                        <span class="pro-y">2026</span>
+                    </button>
+                    <button class="pro-btn" data-tab="pro3">
+                        <span class="pro-n">A Postmodern Paradox</span>
+                        <span class="pro-e">형태는 기능을 따른다는 오랜 원칙에 반박하는 포스트모더니즘</span>
+                        <span class="pro-y">2026</span>
+                    </button>
+                    <div class="p-more">
+                        <h1 class="p-more-c"><a href="projects.html">More Detail ></a></h1>
+                    </div>
+                </div>
+
+                <div class="pro-see">
+                    <img class="pro-img active"
+                        src="./images/Pattern_20261825_김지원_밀도의 주파수_Unit_repeat 4x4.jpg" id="pro1"
+                        alt="작품명 A">
+                    <video class="pro-img" src="./images/작품2.mp4" id="pro2" alt="작품명 B" autoplay muted loop></video>
+                    <img class="pro-img" src="./images/작품3.png" id="pro3" alt="작품명 C">
+                </div>
+            </div>
+
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="contact-hd">
+                <p>04 <strong>Contact</strong></p>
+            </div>
+            <div class="co-slider">
+                <div class="co-mg">
+                    <img src="./images/M1.png" alt="M1">
+                    <img src="./images/M2.png" alt="M2">
+                    <img src="./images/M3.png" alt="M3">
+                </div>
+            </div>
+            <div class="co">
+
+                <div class="co-me">
+                    <h1 class="co-me-t">Talk to me about project</h1>
+                    <h1 class="co-me-c"><a href="mailto:uomlf.kimi@gmail.com">Contact me :]</a></h1>
+                </div>
+                <div class="co-in">
+                    <h1> L &nbsp;&nbsp;&nbsp; Seoul, Korea</h1>
+                    <h1> P &nbsp;&nbsp;&nbsp; +82 10 2915 2593</h1>
+                    <h1> C &nbsp;&nbsp;&nbsp; uomlf.kimi@gmail.com</h1>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="fin-logo">
+            <img src="./images/logo-white 1.png" alt="logo-white">
+        </div>
+        <div class="fin-fin">
+            <div class="fin-top">
+                <a href="#">Back to top</a>
+            </div>
+            <div class="fin-bottom">
+                <p>Website by Kim Jiwon</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
